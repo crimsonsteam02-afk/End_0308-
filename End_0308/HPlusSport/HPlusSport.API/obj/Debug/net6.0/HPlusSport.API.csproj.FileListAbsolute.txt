@@ -1,0 +1,89 @@
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/bin/Debug/net6.0/appsettings.Development.json
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/bin/Debug/net6.0/appsettings.json
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/bin/Debug/net6.0/HPlusSport.API.staticwebassets.endpoints.json
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/bin/Debug/net6.0/HPlusSport.API
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/bin/Debug/net6.0/HPlusSport.API.deps.json
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/bin/Debug/net6.0/HPlusSport.API.runtimeconfig.json
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/bin/Debug/net6.0/HPlusSport.API.dll
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/bin/Debug/net6.0/HPlusSport.API.pdb
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/bin/Debug/net6.0/Humanizer.dll
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/bin/Debug/net6.0/Microsoft.EntityFrameworkCore.dll
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/bin/Debug/net6.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/bin/Debug/net6.0/Microsoft.EntityFrameworkCore.Design.dll
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/bin/Debug/net6.0/Microsoft.EntityFrameworkCore.InMemory.dll
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/bin/Debug/net6.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/bin/Debug/net6.0/Microsoft.Extensions.Caching.Memory.dll
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/bin/Debug/net6.0/Microsoft.OpenApi.dll
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/bin/Debug/net6.0/MySqlConnector.dll
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/bin/Debug/net6.0/Pomelo.EntityFrameworkCore.MySql.dll
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/bin/Debug/net6.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/bin/Debug/net6.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/bin/Debug/net6.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/obj/Debug/net6.0/HPlusSport.API.csproj.AssemblyReference.cache
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/obj/Debug/net6.0/rpswa.dswa.cache.json
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/obj/Debug/net6.0/HPlusSport.API.GeneratedMSBuildEditorConfig.editorconfig
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/obj/Debug/net6.0/HPlusSport.API.AssemblyInfoInputs.cache
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/obj/Debug/net6.0/HPlusSport.API.AssemblyInfo.cs
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/obj/Debug/net6.0/HPlusSport.API.csproj.CoreCompileInputs.cache
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/obj/Debug/net6.0/HPlusSport.API.MvcApplicationPartsAssemblyInfo.cs
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/obj/Debug/net6.0/HPlusSport.API.MvcApplicationPartsAssemblyInfo.cache
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/obj/Debug/net6.0/HPlusSport.API.sourcelink.json
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/obj/Debug/net6.0/rjimswa.dswa.cache.json
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/obj/Debug/net6.0/rjsmrazor.dswa.cache.json
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/obj/Debug/net6.0/rjsmcshtml.dswa.cache.json
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/obj/Debug/net6.0/scopedcss/bundle/HPlusSport.API.styles.css
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/obj/Debug/net6.0/staticwebassets.build.json
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/obj/Debug/net6.0/staticwebassets.build.json.cache
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/obj/Debug/net6.0/staticwebassets.development.json
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/obj/Debug/net6.0/staticwebassets.build.endpoints.json
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/obj/Debug/net6.0/swae.build.ex.cache
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/obj/Debug/net6.0/HPlusSpo.33A852E7.Up2Date
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/obj/Debug/net6.0/HPlusSport.API.dll
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/obj/Debug/net6.0/refint/HPlusSport.API.dll
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/obj/Debug/net6.0/HPlusSport.API.pdb
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/obj/Debug/net6.0/HPlusSport.API.genruntimeconfig.cache
+/Users/openhaus/Desktop/tule/academic/Baze/400 LVL/1st Semester/COM 313 - Application Programming With Java/Assessment/HSpotASPapi/End_0308/HPlusSport/HPlusSport.API/obj/Debug/net6.0/ref/HPlusSport.API.dll
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\bin\Debug\net6.0\appsettings.Development.json
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\bin\Debug\net6.0\appsettings.json
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\bin\Debug\net6.0\HPlusSport.API.staticwebassets.endpoints.json
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\bin\Debug\net6.0\HPlusSport.API.exe
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\bin\Debug\net6.0\HPlusSport.API.deps.json
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\bin\Debug\net6.0\HPlusSport.API.runtimeconfig.json
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\bin\Debug\net6.0\HPlusSport.API.dll
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\bin\Debug\net6.0\HPlusSport.API.pdb
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\bin\Debug\net6.0\Humanizer.dll
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.InMemory.dll
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\bin\Debug\net6.0\Microsoft.OpenApi.dll
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\bin\Debug\net6.0\MySqlConnector.dll
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\bin\Debug\net6.0\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\obj\Debug\net6.0\HPlusSport.API.csproj.AssemblyReference.cache
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\obj\Debug\net6.0\rpswa.dswa.cache.json
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\obj\Debug\net6.0\HPlusSport.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\obj\Debug\net6.0\HPlusSport.API.AssemblyInfoInputs.cache
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\obj\Debug\net6.0\HPlusSport.API.AssemblyInfo.cs
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\obj\Debug\net6.0\HPlusSport.API.csproj.CoreCompileInputs.cache
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\obj\Debug\net6.0\HPlusSport.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\obj\Debug\net6.0\HPlusSport.API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\obj\Debug\net6.0\rjimswa.dswa.cache.json
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\obj\Debug\net6.0\rjsmrazor.dswa.cache.json
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\obj\Debug\net6.0\rjsmcshtml.dswa.cache.json
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\obj\Debug\net6.0\scopedcss\bundle\HPlusSport.API.styles.css
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\obj\Debug\net6.0\staticwebassets.build.json
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\obj\Debug\net6.0\staticwebassets.build.json.cache
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\obj\Debug\net6.0\staticwebassets.development.json
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\obj\Debug\net6.0\staticwebassets.build.endpoints.json
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\obj\Debug\net6.0\swae.build.ex.cache
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\obj\Debug\net6.0\HPlusSpo.33A852E7.Up2Date
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\obj\Debug\net6.0\HPlusSport.API.dll
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\obj\Debug\net6.0\refint\HPlusSport.API.dll
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\obj\Debug\net6.0\HPlusSport.API.pdb
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\obj\Debug\net6.0\HPlusSport.API.genruntimeconfig.cache
+C:\Users\USER\Downloads\End_0308 (1)\End_0308\HPlusSport\HPlusSport.API\obj\Debug\net6.0\ref\HPlusSport.API.dll
